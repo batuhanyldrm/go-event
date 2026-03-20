@@ -1,0 +1,11 @@
+
+event-ingestion
+*.exe
+
+.env
+
+vendor/
+
+.idea/
+.vscode/
+*.swp
